@@ -1,1 +1,1 @@
-Welcome to the advert-of-code wiki!
+Welcome to the advent-of-code wiki!
